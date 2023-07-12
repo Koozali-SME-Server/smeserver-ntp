@@ -1,0 +1,4 @@
+#ntp
+:programname, isequal, "ntpd"            /var/log/ntp.log
+& stop
+

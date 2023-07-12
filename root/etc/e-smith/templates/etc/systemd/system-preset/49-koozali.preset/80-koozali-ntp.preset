@@ -1,0 +1,4 @@
+# nut ntpd specific subservices
+# this would conflict with ntpd
+disable 	ntpdate.service
+

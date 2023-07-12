@@ -1,0 +1,8 @@
+{
+    my $pool = $DB->get_prop('ntpd', 'NTPServer');
+    return unless defined $pool;
+    if ($pool eq 'pool.ntp.org')
+    {
+      $DB->set_prop('ntpd', 'NTPServer', 'smeserver.pool.ntp.org')
+    }
+}
