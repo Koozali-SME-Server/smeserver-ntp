@@ -1,10 +1,10 @@
 # $Id: e-smith-ntp.spec,v 1.21 2023/02/06 07:14:17 jpp Exp $
 
-Summary: e-smith specific NTP configuration files and templates
-%define name e-smith-ntp
+Summary: smeserver specific NTP configuration files and templates
+%define name smeserver-ntp
 Name: %{name}
 %define version 2.6.0
-%define release 19
+%define release 20
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -21,6 +21,9 @@ Requires: e-smith-lib >= 1.15.1-19
 AutoReqProv: no
 
 %changelog
+* Mon Mar 11 2024 rename-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.6.0-20.sme
+- Rename to smeserver-ntp [SME: 12359]
+
 * Wed Jul 12 2023 cvs2git.sh aka Brian Read <brianr@koozali.org> 2.6.0-19.sme
 - Roll up patches and move to git repo [SME: 12338]
 
@@ -771,6 +774,7 @@ AutoReqProv: no
 * Mon Dec  4 2000 Adrian Chung <adrianc@e-smith.com>
 - Initial release
 
+Provides: e-smith-ntp
 %description
 Configuration files and templates for the NTP daemon.
 
