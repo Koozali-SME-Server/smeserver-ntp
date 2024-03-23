@@ -4,7 +4,7 @@ Summary: smeserver specific NTP configuration files and templates
 %define name smeserver-ntp
 Name: %{name}
 %define version 11.0.0
-%define release 1
+%define release 2
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -13,14 +13,17 @@ Source: %{name}-%{version}.tar.xz
 
 BuildRoot: /var/tmp/%{name}-%{version}-%{release}-buildroot
 BuildArchitectures: noarch
-BuildRequires: e-smith-devtools >= 1.13.1-03
-Requires: e-smith-formmagick >= 1.4.0-9
-Requires: e-smith-base
+BuildRequires: smeserver-devtools >= 1.13.1-03
+Requires: smeserver-formmagick >= 1.4.0-9
+Requires: smeserver-base
 Requires: ntp
-Requires: e-smith-lib >= 1.15.1-19
+Requires: smeserver-lib >= 1.15.1-19
 AutoReqProv: no
 
 %changelog
+* Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-2.sme
+- Change Requires: e-smith- to Requires:smeserver-
+
 * Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-1.sme
 - Update Release and Version to base version and 1st release for SME11 [SME: 12518]
 
