@@ -19,7 +19,7 @@ safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/ntpd");
 
 # Configuration template expansion of ntp.conf
 foreach my $file (
-    qw(/etc/ntp/step-tickers /etc/ntp.conf  /usr/lib//systemd/system/ntpd.service.d/50koozali.conf))
+    qw(/etc/ntp.conf  /usr/lib//systemd/system/ntpd.service.d/50koozali.conf))
 {
     templates2events($file, qw(
 	    timeserver-update
