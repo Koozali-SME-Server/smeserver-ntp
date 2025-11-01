@@ -18,3 +18,4 @@
 ExecStartPre=-/sbin/e-smith/expand-template /etc/ntp.conf
 ExecStartPre=-/sbin/e-smith/systemd/initializedate
 Restart=always
+SyslogIdentifier=ntpd

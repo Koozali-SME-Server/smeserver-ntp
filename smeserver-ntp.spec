@@ -4,7 +4,7 @@ Summary: smeserver specific NTP configuration files and templates
 %define name smeserver-ntp
 Name: %{name}
 %define version 11.0.0
-%define release 8
+%define release 9
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -21,6 +21,10 @@ Requires: smeserver-lib >= 1.15.1-19
 AutoReqProv: no
 
 %changelog
+* Fri Oct 31 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-9.sme
+- add missing template changes [SME: 12954]
+  set SyslogIdentifier
+
 * Fri Oct 03 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-8.sme
 - add support for multiple coma separated NTPServer [SME: 10623]
 - fix ntpd long to start if not ntp server set [SME: 12954]
