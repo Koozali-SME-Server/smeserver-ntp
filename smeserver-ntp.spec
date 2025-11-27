@@ -4,7 +4,7 @@ Summary: smeserver specific NTP configuration files and templates
 %define name smeserver-ntp
 Name: %{name}
 %define version 11.0.0
-%define release 9
+%define release 10
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -21,6 +21,9 @@ Requires: smeserver-lib >= 1.15.1-19
 AutoReqProv: no
 
 %changelog
+* Wed Nov 26 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-10.sme
+- remove old server-manager panel [SME: 13341]
+
 * Fri Oct 31 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-9.sme
 - add missing template changes [SME: 12954]
   set SyslogIdentifier

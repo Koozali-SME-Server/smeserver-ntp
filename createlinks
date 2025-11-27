@@ -3,13 +3,6 @@
 use esmith::Build::CreateLinks qw(:all);
 
 #--------------------------------------------------
-# actions for manager panel
-#--------------------------------------------------
-my $panel = "manager";
-
-panel_link("datetime", $panel);
-
-#--------------------------------------------------
 # actions for ip-change event
 #--------------------------------------------------
 
